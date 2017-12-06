@@ -1,6 +1,6 @@
 Welcome to the JulianProject wiki!
 
-**Introduction**
+**Introduction**     
 Our project was a simplified version of a space invaders game. We had two ships, one on the top of the screen and one on the bottom, that moved from side to side and shot at each other. The first one to get hit by another's bullet loses.
 ...
 
