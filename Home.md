@@ -1,7 +1,7 @@
 Welcome to the JulianProject wiki!
 
 **Introduction**     
-Our project was a simplified version of a space invaders game. We had two spaceships, one on the top of the screen and one on the bottom. We represented these with red and blue rectangles. Both the top and bottom spaceship can move from side to side. Each spaceship has the ability to shoot bullets at each other; however, the bullets only travel in the vertical direction. The goal of the game is to stay alive and avoid the enemy's fire. Each spaceship has three lives before it's GAME OVER!!! What a hectic, intergalactic battle!
+Our project was a simplified version of a space invaders game. We had two spaceships, one on the top of the screen and one on the bottom. We represented these with red and purple rectangles. Both the top and bottom spaceship should move from side to side. Each spaceship has the ability to shoot bullets at each other; however, the bullets only travel in the vertical direction. The goal of the game is to stay alive and avoid the enemy's fire. Each spaceship has three lives, after which the game's over.
 
 
 
@@ -11,11 +11,11 @@ Designing the game was a lot easier said than done. Essentially, there were 3 ma
 
 **Contributions**
 
-_Jack Julian_ : VGA animation - once the spaceships were displayed, I focused a lot of my efforts on writing code to get them to move to the right and left as well as shoot the bullet.
- logic - I have the most coding experience out of my group, so I helped my partners troubleshoot where there were unaccountable errors.
-Github - All three of us each did a little bit for the Github Wiki
+_Jack Julian_ : VGA display and animation- once we found a good starting code for our VGA, I implemented it into Quartus and drew the initial display. I focused a lot of my efforts after this on writing code to get the ships to move side to side.
+logic - I have the most coding experience out of my group, so I helped my partners troubleshoot where there were unaccountable errors in the whole project.
+Github - I set up the Github account, and we each did our portion for the Github Wiki.
 
-_Nik Desai_ : VGA display - my role was mainly to get the project rolling by setting up the VGA. I had to fiddle with the vga controller, a little bit of the image generator, and creating the blocks to include into the schematic.
+_Nik Desai_ : VGA schematic- my role was mainly to get the project rolling by setting up the VGA. I had to fiddle with the the blocks and their values to include into the schematic.
 I was involved in the Github Wiki as well.
  
 _Jeron Heil_ : VGA schematic- worked on setting up the block diagrams to help set up the VGA.
@@ -24,12 +24,14 @@ Presentation of our Game - I was primarily in charge of editing the code to make
 
 
 **Known Issues**(issues, possible solutions)
+Our biggest issue with this project was getting movement from our ships. Once we finally figured out how to use the buttons, we realized we were going to need to debounce them to get them to work properly. The best solution would have been to debounce the buttons by altering some code from online and then citing it. Also, because we spent so much failed time trying to get the ships moving side to side, we failed to complete much of the details of the project, such as the states to signal when the game was over and when it was restarting.
 
 **Intellectual Property** (IP, merits)
+The "hw_image_generator" file was largely scrapped and reassembled to be in a format useful to us. Also, we altered the values in "vga_controller" to match our monitor. For the block file, we reconfigured the other files and updated the blocks. We then updated what the inputs and outputs for each block pointed to.
 
 
 **Conclusion**
-Overall, this project, although very challenging and demanding, was very fun to accomplish, very informative as it taught all of us a lot about digital systems design, and it gave us some insight on what electrical and computer engineers actually do. We definitely underestimated how many hours we would have had to put in, so in hindsight we definitely could have started earlier. Besides a few glitches, I feel our goal was met with a good amount of success. We were all very proud of ourselves when we finally finished!
+Overall, this project was very challenging and we should have worked from the ground up lot more rather than just trying to jump into it. I feel now that we're done working on it, even though we were partly unsuccessful, I have a much better idea of designing digital systems than I did previously, and I could probably re-implement everything we've done and improve upon it very easily. This project definitely taught us a lot about how working as a team is in the workforce, but mainly it showed us the tiny details engineers have to fiddle with every day and how to deal with those details and issues in a calm, productive manner.
 
 **References**
 https://eewiki.net/pages/viewpage.action?pageId=15925278
