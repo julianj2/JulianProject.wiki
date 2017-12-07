@@ -11,7 +11,7 @@ Our project was a simplified version of a space invaders game. We had two ships,
 
 **Contributions**
 
-_Jack Julian_ : VGA, logic, Github wiki
+_Jack Julian_ : VGA, logic, Github and Wiki
 
 _Nik Desai_ : VGA
  
